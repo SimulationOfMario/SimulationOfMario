@@ -43,10 +43,14 @@
   </h2>
 </div>
 
-- ### 🕹️ [Set Wars: Cardinal Bounds](https://simulationofdreams.itch.io/set-wars-cardinal-bounds) : This is my FYP, a videogame made in Godot!
-- #### 🚀 [Mortis Space Mission](https://github.com/Hap-Studio) : This project is a game made in Unity with a [friend](https://github.com/CreatorBeastGD)!
-- #### ☕ [My Life As A...](https://youtu.be/v6n0uqqxxk4?si=58_5z0NOVJnwoeUn) : This project was created/led by me in a group of 8 people using Unity!
-- #### 🎰 [PokéRoll](https://pokeroll.es) : This project is created/led by me with four friends using React!
+<div align="center">
+  <a href="https://simulationofdreams.itch.io/set-wars-cardinal-bounds"><img src="https://img.itch.zone/aW1nLzIzOTQ3Nzc4LmpwZw==/original/DPPYA%2F.jpg" width="250" title="Set Wars: Cardinal Bounds"></a>
+  <a href="https://github.com/Hap-Studio"><img src="https://github.com/user-attachments/assets/89c370e6-b0aa-4ecc-8a24-bf7deca4a8b7" width="250" title="Mortis Space Mission"></a>
+</div>
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=v6n0uqqxxk4"><img src="https://github.com/user-attachments/assets/00505958-fbd5-4ba6-88bb-cd48a54c28ce" width="250" title="My Life As A..."></a>
+  <a href="https://github.com/Magnet-Studio"><img src="https://github.com/Magnet-Studio/PokeRoll/blob/main/src/images/logo.png" width="250" alt="PokéRoll" title="PokéRoll"/></a> 
+</div>
 
 ---
 
