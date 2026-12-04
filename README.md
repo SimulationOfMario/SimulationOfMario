@@ -45,7 +45,7 @@
 
 <div align="center">
   <a href="https://simulationofdreams.itch.io/set-wars-cardinal-bounds"><img src="https://img.itch.zone/aW1nLzIzOTQ3Nzc4LmpwZw==/original/DPPYA%2F.jpg" width="250" title="Set Wars: Cardinal Bounds"></a>
-  <a href="https://github.com/Hap-Studio"><img src="https://github.com/user-attachments/assets/89c370e6-b0aa-4ecc-8a24-bf7deca4a8b7" width="250" title="Mortis Space Mission"></a>
+  <a href="https://github.com/DemonHapter"><img src="https://github.com/user-attachments/assets/89c370e6-b0aa-4ecc-8a24-bf7deca4a8b7" width="250" title="Mortis Space Mission"></a>
 </div>
 <div align="center">
   <a href="https://www.youtube.com/watch?v=v6n0uqqxxk4"><img src="https://github.com/user-attachments/assets/00505958-fbd5-4ba6-88bb-cd48a54c28ce" width="250" title="My Life As A..."></a>
